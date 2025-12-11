@@ -25,7 +25,7 @@ class StringHelper
     public static function sanitizeForFileSystem(
         $string,
         $replace = self::DEFAULT_REPLACEMENT_CHAR,
-        array $forbidden = null
+        ?array $forbidden = null
     ) {
         if (!is_string($string)) {
             throw new \InvalidArgumentException("String expected, " . gettype($string) . "given");
